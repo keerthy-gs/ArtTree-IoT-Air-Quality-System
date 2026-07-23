@@ -4,6 +4,12 @@ An ESP32-based IoT system that monitors environmental conditions, detects poor a
 
 The complete project was developed and tested using the Wokwi simulator and sends live sensor data to a ThingSpeak cloud dashboard.
 
+## Live Simulation
+
+[Open the ArtTree Wokwi Simulation](https://wokwi.com/projects/470367345316689921)
+
+> The public simulation uses `YOUR_WRITE_API_KEY` for security. Add your own ThingSpeak Write API Key to enable cloud uploads.
+
 ## Features
 
 - Measures temperature and humidity using a DHT22 sensor
