@@ -110,6 +110,24 @@ The system successfully demonstrated:
 - Successful ThingSpeak uploads
 - Live dashboard access from a mobile phone
 
+## Project Screenshots
+
+### Wokwi Circuit
+
+![Wokwi circuit](wokwi_circuit.png)
+
+### Moderate Air Quality
+
+![Moderate air quality](wokwi_poor_air.png)
+
+### Poor Air Quality and Purifier ON
+
+![Poor air quality](wokwi_moderate_air.png)
+
+### ThingSpeak Cloud Dashboard
+
+![ThingSpeak dashboard](thingspeak_dashboard.png)
+
 ## Limitations
 
 This version is simulation-based and has not yet been validated using physical sensors or a real purifier.
